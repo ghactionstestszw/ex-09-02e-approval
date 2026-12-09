@@ -38,6 +38,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: production-approval
+      deployment: false
     steps:
       - name: Approval confirmed
         run: echo "Production deploy approved by reviewer"
